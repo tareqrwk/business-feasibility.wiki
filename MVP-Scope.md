@@ -17,16 +17,33 @@ This document ensures:
 
 ## 2. MVP Goal
 
-### Primary Goal
+### 2.1 Primary Goal
 Allow a user to:
 > Enter a business idea → receive a basic feasibility report with cost + market insights.
 
 ### Success Criteria
-The MVP is successful if:
+The MVP is successful if the software generates a clear feasibility report for the user when prompted with a business idea. The software should estimate the costs and profitability that comes with starting and maintaining the business idea, along with a guide/sample timeline/tutorial for starting the business.
+
+In short, the MVP is successful if:
 - Users can input a business idea easily
 - The system generates a clear feasibility report
 - Costs and profitability estimates are understandable
 - The app demonstrates real value for early users
+
+### 2.2
+Feasibility report should include the following:
+
+* Startup cost estimation including needed equipment/assets/capital etc
+* Competitor analysis
+* Monthly operating costs
+* Legal/Regulation analysis based on location
+* Location analysis 
+* Inventory analysis
+* Skill based analysis (the type of labour required to get the job done and the correct people for the job)
+* Profitability estimation 
+* Break-even estimate 
+* Expenses analysis (COGS) 
+* Feasibility Score (A summary of the analysis above and the score)
 
 ---
 
