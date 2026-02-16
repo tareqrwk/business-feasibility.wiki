@@ -30,7 +30,7 @@ In short, the MVP is successful if:
 - Costs and profitability estimates are understandable
 - The app demonstrates real value for early users
 
-### 2.2
+### 2.2 Feasibility Report
 Feasibility report should include the following:
 
 * Startup cost estimation including needed equipment/assets/capital etc
@@ -80,7 +80,7 @@ System should dynamically ask:
 - Pricing assumptions (if known)
 
 Purpose:
-Collect enough info for accurate feasibility estimates.
+Collect enough info for accurate feasibility estimates, comparisons with similar businesses and assessing brand
 
 ---
 
