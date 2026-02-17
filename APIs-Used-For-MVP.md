@@ -15,9 +15,8 @@ After v1, we’ll add **Maps/Geocoding APIs** for location-aware analysis.
 
 ### Recommended: **Brave Search API**
 **Why this is the best fit for LaunchLens (v1):**
-- Strong “general web” coverage with a simple developer experience and predictable pricing. :contentReference[oaicite:0]{index=0}
-- Provides monthly free credit (useful for MVP testing and early users). :contentReference[oaicite:1]{index=1}
-
+- Strong “general web” coverage with a simple developer experience and predictable pricing. 
+- Provides monthly free credit (useful for MVP testing and early users). 
 **How LaunchLens will use it**
 - **Query expansion:** Convert the user’s business question into search queries (industry terms, local competitors, “pricing”, “reviews”, “case study”, etc.).
 - **Multi-pass retrieval:**  
@@ -34,7 +33,7 @@ After v1, we’ll add **Maps/Geocoding APIs** for location-aware analysis.
 
 ### Fallback Option: **Bing Web Search (Azure)**
 If Brave coverage is insufficient for a niche market, we can add Bing as a fallback provider.
-- Azure Bing Search is widely used and offers multiple search plans and tiers. :contentReference[oaicite:2]{index=2}
+- Azure Bing Search is widely used and offers multiple search plans and tiers. 
 
 ---
 
@@ -43,7 +42,7 @@ If Brave coverage is insufficient for a niche market, we can add Bing as a fallb
 ### Recommended: **OpenAI Responses API (GPT-5 / GPT-5.2)**
 **Why this is the best fit for LaunchLens (v1):**
 - Responses API is designed for “agent-like” apps and supports built-in tools (including web search and file search if we want a unified stack later). :contentReference[oaicite:3]{index=3}
-- Clear pricing + model lineup for scaling from MVP to production. :contentReference[oaicite:4]{index=4}
+- Clear pricing + model lineup for scaling from MVP to production. 
 
 **How LaunchLens will use it**
 - **Core pipeline (Search → Synthesize → Structure):**
@@ -61,11 +60,11 @@ If Brave coverage is insufficient for a niche market, we can add Bing as a fallb
   - Every report section returns as JSON (or a schema-validated structure) so the UI can render cards, tables, and “evidence chips” cleanly.
 
 - **Model choice**
-  - Use **GPT-5.2** when we need deeper reasoning (full reports, long analysis). :contentReference[oaicite:5]{index=5}
-  - Use **GPT-5 / GPT-5 mini** for fast UX steps (query suggestions, small rewrites, quick summaries). :contentReference[oaicite:6]{index=6}
+  - Use **GPT-5.2** when we need deeper reasoning (full reports, long analysis). 
+  - Use **GPT-5 / GPT-5 mini** for fast UX steps (query suggestions, small rewrites, quick summaries). 
 
 **Optional (later): OpenAI web_search tool instead of a separate search API**
-- If we want one vendor + simpler orchestration, the Responses API can enable web search via tools. :contentReference[oaicite:7]{index=7}  
+- If we want one vendor + simpler orchestration, the Responses API can enable web search via tools.  
 (For v1, we’re keeping search separate as you planned.)
 
 ---
@@ -75,8 +74,8 @@ If Brave coverage is insufficient for a niche market, we can add Bing as a fallb
 ### Recommended: **Supabase (Postgres + Auth + RLS)**
 **Why this is the best fit for LaunchLens (v1):**
 - One platform for **Postgres**, **Auth**, **Row Level Security**, file storage, and serverless functions—great for a startup MVP.
-- Clear product pricing and a generous starting point for new apps. :contentReference[oaicite:8]{index=8}
-- Auth supports common flows like magic links + standard auth email templates. :contentReference[oaicite:9]{index=9}
+- Clear product pricing and a generous starting point for new apps. 
+- Auth supports common flows like magic links + standard auth email templates. 
 
 **How LaunchLens will use it**
 - **Auth**
@@ -100,7 +99,7 @@ If Brave coverage is insufficient for a niche market, we can add Bing as a fallb
 
 ### Auth Alternative (if you want best-in-class auth UX): **Clerk**
 If you ever want to offload auth complexity and get polished UI + enterprise options:
-- Clerk pricing and plan details are straightforward. :contentReference[oaicite:10]{index=10}  
+- Clerk pricing and plan details are straightforward. 
 You can still keep **Supabase Postgres** as the DB and let Clerk handle auth.
 
 ---
@@ -111,10 +110,10 @@ You can still keep **Supabase Postgres** as the DB and let Clerk handle auth.
 You’d add this once location becomes a real differentiator (local competitors, foot-traffic proxies, neighborhood targeting, route-based service areas).
 
 **Option A: Google Maps Platform (Geocoding + Places)**
-- Official usage & billing guidance is well-documented. :contentReference[oaicite:11]{index=11}
+- Official usage & billing guidance is well-documented. 
 
 **Option B: Mapbox**
-- Flexible pay-as-you-go model with pricing tools and strong mapping customization. :contentReference[oaicite:12]{index=12}
+- Flexible pay-as-you-go model with pricing tools and strong mapping customization. 
 
 ---
 
@@ -155,6 +154,6 @@ You’d add this once location becomes a real differentiator (local competitors,
 ---
 
 ### Summary of “Best APIs” for v1
-- **Web Search:** Brave Search API :contentReference[oaicite:13]{index=13}  
-- **LLM:** OpenAI Responses API (GPT-5 / GPT-5.2) :contentReference[oaicite:14]{index=14}  
-- **DB + Auth:** Supabase (Postgres + Auth + RLS) :contentReference[oaicite:15]{index=15}
+- **Web Search:** Brave Search API   
+- **LLM:** OpenAI Responses API (GPT-5 / GPT-5.2)  
+- **DB + Auth:** Supabase (Postgres + Auth + RLS) 
